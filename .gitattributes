@@ -1,0 +1,16 @@
+# Auto detect text files and normalize line endings to LF
+* text=auto
+
+# Force LF for shell scripts (for Linux compatibility)
+*.sh text eol=lf
+
+# Force CRLF for Windows batch files
+*.bat text eol=crlf
+
+# Template files should use LF (Linux standard)
+GenericModuleTemplates/* text eol=lf
+
+# Binary files
+*.png binary
+*.jpg binary
+*.mp4 binary
