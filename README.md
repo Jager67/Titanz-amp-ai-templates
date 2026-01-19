@@ -150,7 +150,7 @@ sudo systemctl start titanztv-ai.service
 ```nginx
 server {
     listen 80;
-    server_name ai.titanztv.com;
+    server_name ai.titanz.tv;
     
     location / {
         proxy_pass http://localhost:7860;
@@ -215,7 +215,7 @@ If these templates helped you, consider:
 ## 🔗 Links
 
 - [CubeCoders AMP](https://cubecoders.com/AMP)
-- [Titanztv Website](https://titanztv.com) *(add your site)*
+- [Titanztv Website](https://titanz.tv) 
 - [Report Issues](https://github.com/Titanztv/amp-ai-templates/issues)
 
 **Last Updated:** January 2026
