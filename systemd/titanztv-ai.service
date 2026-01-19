@@ -1,0 +1,22 @@
+[Unit]
+Description=Titanztv AI Services Manager
+Documentation=https://github.com/Titanztv/amp-ai-templates
+After=syslog.target
+After=network-online.target
+Wants=network-online.target
+PartOf=titanztv-ai.target
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+User=titanztv
+Group=titanztv
+ExecStart=/opt/titanztv/amp/ampinstmgr startboot
+TimeoutSec=120
+ExecStop=/opt/titanztv/amp/ampinstmgr stopall
+TimeoutStopSec=300
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
